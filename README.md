@@ -16,27 +16,27 @@ Lightweight, easy to understand, and perfect for learning basic PHP and SQL fund
 ## 🚀 Setup Instructions
 
 1. **Clone this repository**
+
    ```bash
    git clone https://github.com/<your-username>/<your-repo-name>.git
    cd <your-repo-name>
    ```
 
-````
-
 2. **Import the database**
 
-   * Open your MySQL client or phpMyAdmin.
-   * Create a new database, for example: `todo_app`.
-   * Import the provided `database.sql` file into it (if available).
+   - Open your MySQL client or phpMyAdmin.
+   - Create a new database, for example: `todo_app`.
+   - Import the provided `database.sql` file into it (if available).
 
 3. **Configure the database connection**
 
-   * Open the file located at:
+   - Open the file located at:
 
      ```
      app/config.php
      ```
-   * Update the credentials according to your local setup:
+
+   - Update the credentials according to your local setup:
 
      ```php
      $host = "localhost";
@@ -47,9 +47,9 @@ Lightweight, easy to understand, and perfect for learning basic PHP and SQL fund
 
 4. **Run the app**
 
-   * Place the project folder in your web server directory (for example, `htdocs` if you’re using XAMPP).
-   * Start Apache and MySQL from your control panel.
-   * Open your browser and navigate to:
+   - Place the project folder in your web server directory (for example, `htdocs` if you’re using XAMPP).
+   - Start Apache and MySQL from your control panel.
+   - Open your browser and navigate to:
 
      ```
      http://localhost/<your-folder-name>/public/
@@ -59,10 +59,10 @@ Lightweight, easy to understand, and perfect for learning basic PHP and SQL fund
 
 ## 💡 Features
 
-* Add, edit, and delete tasks using Bootstrap **modals**
-* Tasks stored and managed in a **MySQL database**
-* Responsive and clean interface built with **Bootstrap 5**
-* Lightweight and **easy to modify or extend**
+- Add, edit, and delete tasks using Bootstrap **modals**
+- Tasks stored and managed in a **MySQL database**
+- Responsive and clean interface built with **Bootstrap 5**
+- Lightweight and **easy to modify or extend**
 
 ---
 
@@ -91,9 +91,9 @@ Lightweight, easy to understand, and perfect for learning basic PHP and SQL fund
 
 This project is made for **learning purposes** — ideal if you want to:
 
-* Practice native PHP CRUD logic
-* Understand the basics of working with MySQL
-* Learn clean structure and Bootstrap integration
+- Practice native PHP CRUD logic
+- Understand the basics of working with MySQL
+- Learn clean structure and Bootstrap integration
 
 Feel free to **refactor**, **extend**, or use it as a base for more advanced PHP projects.
 
@@ -102,4 +102,7 @@ Feel free to **refactor**, **extend**, or use it as a base for more advanced PHP
 ## 📜 License
 
 This project is open-source and available under the **MIT License**.
-````
+
+```
+
+```
